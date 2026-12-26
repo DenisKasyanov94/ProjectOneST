@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Окружение и секреты
+.env
+.env.*
+!.env.example
+
+# Кэши инструментов
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Сборка
+dist/
+build/
+
+# IDE / редакторы
+.idea/
+.vscode/
+
+# Celery
+celerybeat-schedule*
+
+# Логи
+*.log
+
+# Локальные тома docker
+/data/
+
